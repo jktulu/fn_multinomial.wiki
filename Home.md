@@ -2,7 +2,7 @@ These functions modify functions in R packages _MASS_ [Venables & Ripley 2012] a
 
 **The code will be synced and uploaded on 20 June 2016.**
 
-References:
+**References:**
 
 Croissant (2013). mlogit: multinomial logit model. R package version 0.2-4. http://CRAN.R-project.org/package=mlogit, accessed 1 June 2016.
 
