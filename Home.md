@@ -1,1 +1,3 @@
-The code will be synced and uploaded on 20 June 2016.
+These functions modify functions in R packages MASS [Venables & Ripley 2012] and mlogit [Croissant 2013] in order to implement backward-step procedure for multinomial logit models and estimate point elasticities in objects of class 'mlogit'. The latter was informed by the user discussion found here: http://stackoverflow.com/questions/25831729/ma…
+
+**The code will be synced and uploaded on 20 June 2016.**
