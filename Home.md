@@ -1,3 +1,3 @@
-These functions modify functions in R packages MASS [Venables & Ripley 2012] and mlogit [Croissant 2013] in order to implement backward-step procedure for multinomial logit models and estimate point elasticities in objects of class 'mlogit'. The latter was informed by the user discussion found here: http://stackoverflow.com/questions/25831729/ma…
+These functions modify functions in R packages _MASS_ [Venables & Ripley 2012] and _mlogit_ [Croissant 2013] in order to implement backward-step procedure for multinomial logit models and estimate point elasticities in objects of class _mlogit_. The latter was informed by the user discussion found here: http://stackoverflow.com/questions/25831729/marginal-effects-of-mlogit-in-r
 
 **The code will be synced and uploaded on 20 June 2016.**
